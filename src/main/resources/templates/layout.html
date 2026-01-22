@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:layout="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title layout:title-pattern="$LAYOUT_TITLE - $CONTENT_TITLE">GameShare</title>
+    <link rel="stylesheet" href="/front/css/styles.css">
+</head>
+<body>
+<!-- Header -->
+<header class="header">
+    <div class="container">
+        <nav class="nav">
+            <a href="index.html" class="logo">GameShare</a>
+            <ul class="nav-links">
+                <li><a href="store.html">Store</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="wishlist.html">Wishlist</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="minigames/minigames.html">Mini Games</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" class="search-input" id="header-search" placeholder="Search games..." onkeypress="handleSearchKeyPress(event)">
+                <button class="btn btn-icon search-btn" onclick="performSearch()" aria-label="Search">🔍</button>
+            </div>
+            <div class="nav-actions">
+                <div class="notification-dropdown">
+                    <button class="btn btn-icon notification-button" aria-label="Notifications">
+                        🔔
+                        <span class="notification-badge">3</span>
+                    </button>
+                    <div class="notification-panel">
+                        <div class="notification-item">
+                            <strong>New Game Release</strong>
+                            <p class="text-muted">Cyber Legends is now available!</p>
+                        </div>
+                        <div class="notification-item">
+                            <strong>Sale Alert</strong>
+                            <p class="text-muted">50% off on all indie games</p>
+                        </div>
+                        <div class="notification-item">
+                            <strong>Cashback Earned</strong>
+                            <p class="text-muted">You earned $5.00 cashback</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="cart.html" class="btn btn-icon">
+                    🛒
+                    <span class="notification-badge cart-counter">2</span>
+                </a>
+                <a href="/login" class="btn btn-primary">Login</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<section layout:fragment="content">
+
+</section>
+
+<!-- Footer -->
+<footer style="background: var(--bg-secondary); border-top: 1px solid var(--border-color); padding: 4rem 0 2rem; margin-top: 4rem;">
+    <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; margin-bottom: 3rem;">
+            <div>
+                <h3 style="margin-bottom: 1rem; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">GameShare</h3>
+                <p class="text-muted" style="margin-bottom: 1.5rem;">Your ultimate gaming destination. Discover, play, and share amazing games.</p>
+                <div style="display: flex; gap: 1rem;">
+                    <a href="#" class="btn btn-icon" style="background: var(--bg-tertiary);">📘</a>
+                    <a href="#" class="btn btn-icon" style="background: var(--bg-tertiary);">🐦</a>
+                    <a href="#" class="btn btn-icon" style="background: var(--bg-tertiary);">📷</a>
+                    <a href="#" class="btn btn-icon" style="background: var(--bg-tertiary);">▶️</a>
+                </div>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1rem;">Quick Links</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 0.75rem;"><a href="store.html" style="color: var(--text-secondary);">Store</a></li>
+                    <li style="margin-bottom: 0.75rem;"><a href="library.html" style="color: var(--text-secondary);">My Library</a></li>
+                    <li style="margin-bottom: 0.75rem;"><a href="wishlist.html" style="color: var(--text-secondary);">Wishlist</a></li>
+                    <li style="margin-bottom: 0.75rem;"><a href="profile.html" style="color: var(--text-secondary);">Profile</a></li>
+                    <li style="margin-bottom: 0.75rem;"><a href="cart.html" style="color: var(--text-secondary);">Cart</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1rem;">Support</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 0.75rem;"><a href="#" style="color: var(--text-secondary);">Help Center</a></li>
+                    <li style="margin-bottom: 0.75rem;"><a href="#" style="color: var(--text-secondary);">Contact Us</a></li>
+                    <li style="margin-bottom: 0.75rem;"><a href="#" style="color: var(--text-secondary);">FAQs</a></li>
+                    <li style="margin-bottom: 0.75rem;"><a href="#" style="color: var(--text-secondary);">System Requirements</a></li>
+                    <li style="margin-bottom: 0.75rem;"><a href="#" style="color: var(--text-secondary);">Refund Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1rem;">Legal</h4>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 0.75rem;"><a href="#" style="color: var(--text-secondary);">Terms of Service</a></li>
+                    <li style="margin-bottom: 0.75rem;"><a href="#" style="color: var(--text-secondary);">Privacy Policy</a></li>
+                    <li style="margin-bottom: 0.75rem;"><a href="#" style="color: var(--text-secondary);">Cookie Policy</a></li>
+                    <li style="margin-bottom: 0.75rem;"><a href="#" style="color: var(--text-secondary);">Publisher Agreement</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1rem;">Newsletter</h4>
+                <p class="text-muted" style="margin-bottom: 1rem; font-size: 0.9rem;">Subscribe to get updates on new games and exclusive deals!</p>
+                <form style="display: flex; gap: 0.5rem;">
+                    <input type="email" class="form-input" placeholder="Your email" style="flex: 1; padding: 0.75rem;">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div style="border-top: 1px solid var(--border-color); padding-top: 2rem; text-align: center;">
+            <p class="text-muted">© 2024 GameShare. All rights reserved. | Made with ❤️ for gamers</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Live Support Widget -->
+<div class="support-widget">
+    <button class="support-button" aria-label="Live Support">💬</button>
+    <div class="support-panel">
+        <div class="support-header">
+            <h4>Live Support</h4>
+            <button class="support-close">✕</button>
+        </div>
+        <div class="support-messages">
+            <div class="message agent">
+                <p>Hello! How can I help you today?</p>
+            </div>
+            <div class="message agent">
+                <p>We're here 24/7 to assist you with any questions.</p>
+            </div>
+        </div>
+        <div class="support-input-area">
+            <input type="text" class="form-input" placeholder="Type your message..." style="flex: 1;">
+            <button class="btn btn-primary">Send</button>
+        </div>
+    </div>
+</div>
+
+<script src="/front/js/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:layout="http://www.w3.org/1999/xhtml"
+      layout:decorate="~{layout}" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title layout:title-pattern="$LAYOUT_TITLE - $CONTENT_TITLE">Your Ultimate Game Marketplace</title>
+
+</head>
+<body layout:fragment="content">
+
+<!-- Register Form -->
+<section class="section">
+    <div class="container" style="max-width: 500px;">
+        <div class="card">
+            <h2 style="text-align: center; margin-bottom: 2rem;">Create Your Account</h2>
+
+            <form th:object="${registerDto}" method="post">
+                <div class="form-group">
+                    <label class="form-label" for="account-type">Account Type</label>
+                    <select class="form-select" id="account-type" required>
+                        <option value="player">Player</option>
+                        <option value="publisher">Publisher</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="firstname">Firstname</label>
+                    <input th:field="*{firstname}" type="text" id="firstname" class="form-input" placeholder="Choose a firstname" required>
+                    <div style="color: red" th:if="${#fields.hasErrors('firstname')}" th:errors="*{firstname}"></div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="lastname">Lastname</label>
+                    <input th:field="*{lastname}"  type="text" id="lastname" class="form-input" placeholder="Choose a lastname" required>
+                    <div style="color: red" th:if="${#fields.hasErrors('lastname')}" th:errors="*{lastname}"></div>
+                </div>
+
+
+                <div class="form-group">
+                    <label class="form-label" for="username">Username</label>
+                    <input th:field="*{username}" type="text" id="username" class="form-input" placeholder="Choose a username" required>
+                    <div style="color: red" th:if="${#fields.hasErrors('username')}" th:errors="*{username}"></div>
+                </div>
+
+
+                <div class="form-group">
+                    <label class="form-label" for="email">Email</label>
+                    <input th:field="*{email}" type="email" id="email" class="form-input" placeholder="Enter your email" required>
+                    <div style="color: red" th:if="${#fields.hasErrors('email')}" th:errors="*{email}"></div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="password">Password</label>
+                    <input th:field="*{password}" type="password" id="password" class="form-input" placeholder="Create a password" required>
+                    <div style="color: red" th:if="${#fields.hasErrors('password')}" th:errors="*{password}"></div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="confirm-password">Confirm Password</label>
+                    <input name="confirmPassword" type="password" id="confirm-password" class="form-input" placeholder="Confirm your password" required>
+                </div>
+
+                <!-- Publisher-only fields -->
+                <div id="publisher-fields" style="display: none;">
+                    <div class="form-group">
+                        <label class="form-label" for="company-name">Company Name</label>
+                        <input type="text" id="company-name" class="form-input" placeholder="Enter your company name">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms" class="checkbox-input" required>
+                        <label for="terms" class="form-label" style="margin: 0;">
+                            I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                    Create Account
+                </button>
+            </form>
+
+            <div style="text-align: center; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border-color);">
+                <p class="text-muted">Already have an account?</p>
+                <a href="/login" class="btn btn-outline" style="width: 100%; margin-top: 1rem;">
+                    Login
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+</body>
+</html>

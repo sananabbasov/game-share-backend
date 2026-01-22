@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:layout="http://www.w3.org/1999/xhtml"
+      layout:decorate="~{layout}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title layout:title-pattern="$LAYOUT_TITLE - $CONTENT_TITLE">Your Ultimate Game Marketplace</title>
+
+</head>
+<body layout:fragment="content">
+
+
+<!-- Hero Slider -->
+<section class="section" style="padding-top: 0;">
+    <div class="container">
+        <div class="carousel" style="height: 500px; border-radius: 16px; overflow: hidden; margin-bottom: 0;">
+            <button class="carousel-nav carousel-prev">‹</button>
+            <div class="carousel-container">
+                <div class="carousel-slide" style="background: var(--gradient-card); display: flex; align-items: center; justify-content: center; position: relative;">
+                    <div style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0, 212, 255, 0.3) 0%, rgba(139, 92, 246, 0.3) 100%);"></div>
+                    <div style="position: relative; z-index: 1; text-align: center; padding: 2rem; max-width: 800px;">
+                        <h1 style="font-size: 3.5rem; margin-bottom: 1rem; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Cyber Legends</h1>
+                        <p style="font-size: 1.5rem; color: var(--text-secondary); margin-bottom: 2rem;">Epic action-adventure in a cyberpunk future</p>
+                        <div style="display: flex; gap: 1rem; justify-content: center;">
+                            <a href="product.html" class="btn btn-primary btn-lg">Play Now</a>
+                            <a href="store.html" class="btn btn-outline btn-lg">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide" style="background: var(--gradient-card); display: flex; align-items: center; justify-content: center; position: relative;">
+                    <div style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(139, 92, 246, 0.3) 0%, rgba(0, 212, 255, 0.3) 100%);"></div>
+                    <div style="position: relative; z-index: 1; text-align: center; padding: 2rem; max-width: 800px;">
+                        <h1 style="font-size: 3.5rem; margin-bottom: 1rem; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Shadow Warrior</h1>
+                        <p style="font-size: 1.5rem; color: var(--text-secondary); margin-bottom: 2rem;">Intense multiplayer combat awaits</p>
+                        <div style="display: flex; gap: 1rem; justify-content: center;">
+                            <a href="product.html" class="btn btn-primary btn-lg">Play Now</a>
+                            <a href="store.html" class="btn btn-outline btn-lg">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-slide" style="background: var(--gradient-card); display: flex; align-items: center; justify-content: center; position: relative;">
+                    <div style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0, 212, 255, 0.3) 0%, rgba(16, 185, 129, 0.3) 100%);"></div>
+                    <div style="position: relative; z-index: 1; text-align: center; padding: 2rem; max-width: 800px;">
+                        <h1 style="font-size: 3.5rem; margin-bottom: 1rem; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Pixel Adventure</h1>
+                        <p style="font-size: 1.5rem; color: var(--text-secondary); margin-bottom: 2rem;">Amazing indie experience you won't forget</p>
+                        <div style="display: flex; gap: 1rem; justify-content: center;">
+                            <a href="product.html" class="btn btn-primary btn-lg">Play Now</a>
+                            <a href="store.html" class="btn btn-outline btn-lg">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-nav carousel-next">›</button>
+            <div class="carousel-dots">
+                <button class="carousel-dot active"></button>
+                <button class="carousel-dot"></button>
+                <button class="carousel-dot"></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Bestseller Games -->
+<section class="section">
+    <div class="container">
+        <div class="flex-between" style="margin-bottom: 2rem;">
+            <h2>🔥 Bestseller Games</h2>
+            <a href="store.html" class="btn btn-outline">View All</a>
+        </div>
+        <div class="product-grid">
+            <a href="product.html" class="product-card" data-category="action" data-price="29.99" data-price-type="paid" data-tags="online,story" data-rating="4.8" data-game-name="Cyber Legends">
+                <div class="product-cover">Game Cover 1</div>
+                <div class="product-info">
+                    <h3 class="product-title">Cyber Legends</h3>
+                    <div class="product-tags">
+                        <span class="tag online">Online</span>
+                        <span class="tag story">Story</span>
+                        <span class="badge" style="background: var(--accent-orange);">Bestseller</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">$29.99</span>
+                        <div class="product-rating">⭐ 4.8</div>
+                    </div>
+                </div>
+            </a>
+            <a href="product.html" class="product-card" data-category="action" data-price="39.99" data-price-type="paid" data-tags="online,story" data-rating="4.9" data-game-name="Shadow Warrior">
+                <div class="product-cover">Game Cover 2</div>
+                <div class="product-info">
+                    <h3 class="product-title">Shadow Warrior</h3>
+                    <div class="product-tags">
+                        <span class="tag online">Online</span>
+                        <span class="tag story">Story</span>
+                        <span class="badge" style="background: var(--accent-orange);">Bestseller</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">$39.99</span>
+                        <div class="product-rating">⭐ 4.9</div>
+                    </div>
+                </div>
+            </a>
+            <a href="product.html" class="product-card" data-category="indie" data-price="9.99" data-price-type="paid" data-tags="online" data-rating="4.9" data-game-name="Pixel Adventure">
+                <div class="product-cover">Game Cover 3</div>
+                <div class="product-info">
+                    <h3 class="product-title">Pixel Adventure</h3>
+                    <div class="product-tags">
+                        <span class="tag online">Online</span>
+                        <span class="badge badge-indie">Indie</span>
+                        <span class="badge" style="background: var(--accent-orange);">Bestseller</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">$9.99</span>
+                        <div class="product-rating">⭐ 4.9</div>
+                    </div>
+                </div>
+            </a>
+            <a href="product.html" class="product-card" data-category="strategy" data-price="19.99" data-price-type="paid" data-tags="online" data-rating="4.7" data-game-name="Empire Builder">
+                <div class="product-cover">Game Cover 4</div>
+                <div class="product-info">
+                    <h3 class="product-title">Empire Builder</h3>
+                    <div class="product-tags">
+                        <span class="tag online">Online</span>
+                        <span class="badge" style="background: var(--accent-orange);">Bestseller</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">$19.99</span>
+                        <div class="product-rating">⭐ 4.7</div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Special Offers / Discounts -->
+<section class="section" style="background: var(--gradient-card); border-top: 2px solid var(--accent-red); border-bottom: 2px solid var(--accent-red);">
+    <div class="container">
+        <div class="flex-between" style="margin-bottom: 2rem;">
+            <div>
+                <h2 style="color: var(--accent-red); margin-bottom: 0.5rem;">🎉 Special Offers</h2>
+                <p class="text-muted">Limited time discounts - Don't miss out!</p>
+            </div>
+            <a href="store.html" class="btn btn-outline">View All Offers</a>
+        </div>
+        <div class="product-grid">
+            <a href="product.html" class="product-card" data-category="action" data-price="29.99" data-price-type="paid" data-tags="online,story" data-rating="4.8" data-discount="40" data-game-name="Cyber Legends">
+                <div class="product-cover">Game Cover 1</div>
+                <div class="product-info">
+                    <h3 class="product-title">Cyber Legends</h3>
+                    <div class="product-tags">
+                        <span class="tag online">Online</span>
+                        <span class="tag story">Story</span>
+                        <span class="badge" style="background: var(--accent-red);">40% OFF</span>
+                    </div>
+                    <div class="product-footer">
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <span class="product-price">$29.99</span>
+                            <span style="text-decoration: line-through; color: var(--text-muted); font-size: 0.9rem;">$49.99</span>
+                        </div>
+                        <div class="product-rating">⭐ 4.8</div>
+                    </div>
+                </div>
+            </a>
+            <a href="product.html" class="product-card" data-category="strategy" data-price="14.99" data-price-type="paid" data-tags="online" data-rating="4.7" data-discount="25" data-game-name="Empire Builder">
+                <div class="product-cover">Game Cover 2</div>
+                <div class="product-info">
+                    <h3 class="product-title">Empire Builder</h3>
+                    <div class="product-tags">
+                        <span class="tag online">Online</span>
+                        <span class="badge" style="background: var(--accent-red);">25% OFF</span>
+                    </div>
+                    <div class="product-footer">
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <span class="product-price">$14.99</span>
+                            <span style="text-decoration: line-through; color: var(--text-muted); font-size: 0.9rem;">$19.99</span>
+                        </div>
+                        <div class="product-rating">⭐ 4.7</div>
+                    </div>
+                </div>
+            </a>
+            <a href="product.html" class="product-card" data-category="indie" data-price="4.99" data-price-type="paid" data-tags="story" data-rating="4.6" data-discount="50" data-game-name="Dream Quest">
+                <div class="product-cover">Game Cover 3</div>
+                <div class="product-info">
+                    <h3 class="product-title">Dream Quest</h3>
+                    <div class="product-tags">
+                        <span class="tag story">Story</span>
+                        <span class="badge badge-indie">Indie</span>
+                        <span class="badge" style="background: var(--accent-red);">50% OFF</span>
+                    </div>
+                    <div class="product-footer">
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <span class="product-price">$4.99</span>
+                            <span style="text-decoration: line-through; color: var(--text-muted); font-size: 0.9rem;">$9.99</span>
+                        </div>
+                        <div class="product-rating">⭐ 4.6</div>
+                    </div>
+                </div>
+            </a>
+            <a href="product.html" class="product-card" data-category="rpg" data-price="19.99" data-price-type="paid" data-tags="story" data-rating="4.5" data-discount="33" data-game-name="Fantasy Quest">
+                <div class="product-cover">Game Cover 4</div>
+                <div class="product-info">
+                    <h3 class="product-title">Fantasy Quest</h3>
+                    <div class="product-tags">
+                        <span class="tag story">Story</span>
+                        <span class="badge" style="background: var(--accent-red);">33% OFF</span>
+                    </div>
+                    <div class="product-footer">
+                        <div style="display: flex; align-items: center; gap: 0.5rem;">
+                            <span class="product-price">$19.99</span>
+                            <span style="text-decoration: line-through; color: var(--text-muted); font-size: 0.9rem;">$29.99</span>
+                        </div>
+                        <div class="product-rating">⭐ 4.5</div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Trending Games -->
+<section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+        <div class="flex-between" style="margin-bottom: 2rem;">
+            <h2>📈 Trending Games</h2>
+            <a href="store.html" class="btn btn-outline">View All</a>
+        </div>
+        <div class="product-grid">
+            <a href="product.html" class="product-card" data-category="rpg" data-price="0" data-price-type="free" data-tags="story" data-rating="4.5" data-game-name="Mystic Realm">
+                <div class="product-cover">Game Cover 1</div>
+                <div class="product-info">
+                    <h3 class="product-title">Mystic Realm</h3>
+                    <div class="product-tags">
+                        <span class="tag story">Story</span>
+                        <span class="badge" style="background: var(--accent-red);">Trending</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price free">Free</span>
+                        <div class="product-rating">⭐ 4.5</div>
+                    </div>
+                </div>
+            </a>
+            <a href="product.html" class="product-card" data-category="indie" data-price="0" data-price-type="free" data-tags="story" data-rating="4.6" data-game-name="Dream Quest">
+                <div class="product-cover">Game Cover 2</div>
+                <div class="product-info">
+                    <h3 class="product-title">Dream Quest</h3>
+                    <div class="product-tags">
+                        <span class="tag story">Story</span>
+                        <span class="badge badge-indie">Indie</span>
+                        <span class="badge" style="background: var(--accent-red);">Trending</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price free">Free</span>
+                        <div class="product-rating">⭐ 4.6</div>
+                    </div>
+                </div>
+            </a>
+            <a href="product.html" class="product-card" data-category="action" data-price="24.99" data-price-type="paid" data-tags="online" data-rating="4.8" data-game-name="Neon Racer">
+                <div class="product-cover">Game Cover 3</div>
+                <div class="product-info">
+                    <h3 class="product-title">Neon Racer</h3>
+                    <div class="product-tags">
+                        <span class="tag online">Online</span>
+                        <span class="badge" style="background: var(--accent-red);">Trending</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">$24.99</span>
+                        <div class="product-rating">⭐ 4.8</div>
+                    </div>
+                </div>
+            </a>
+            <a href="product.html" class="product-card" data-category="rpg" data-price="14.99" data-price-type="paid" data-tags="story" data-rating="4.7" data-game-name="Fantasy Quest">
+                <div class="product-cover">Game Cover 4</div>
+                <div class="product-info">
+                    <h3 class="product-title">Fantasy Quest</h3>
+                    <div class="product-tags">
+                        <span class="tag story">Story</span>
+                        <span class="badge" style="background: var(--accent-red);">Trending</span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">$14.99</span>
+                        <div class="product-rating">⭐ 4.7</div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Indie Games Banner -->
+<section class="section">
+    <div class="container">
+        <div class="indie-banner">
+            <h3 class="indie-banner-title">🎮 Support Indie Developers</h3>
+            <p>Discover amazing indie games and help independent developers thrive!</p>
+            <a href="store.html" class="btn btn-primary mt-3">Browse Indie Games</a>
+        </div>
+    </div>
+</section>
+
+<!-- Mini Games Banner -->
+<section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+        <div class="indie-banner" style="background: linear-gradient(135deg, rgba(0, 212, 255, 0.2) 0%, rgba(139, 92, 246, 0.2) 100%); border-color: var(--accent-blue);">
+            <h3 class="indie-banner-title" style="color: var(--accent-blue);">🎯 Play Mini Games</h3>
+            <p>Play fun, quick games right in your browser! No downloads required. Try our Snake game and Fire & Water puzzle!</p>
+            <a href="minigames/minigames.html" class="btn btn-primary mt-3">Play Mini Games</a>
+        </div>
+    </div>
+</section>
+
+<!-- Important Features -->
+<section class="section">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 3rem;">Why Choose GameShare?</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 3rem;">
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🎮</div>
+                <h3 style="margin-bottom: 1rem;">10K+ Games</h3>
+                <p class="text-muted">Massive collection of games from AAA titles to indie gems. Discover your next favorite game!</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">💰</div>
+                <h3 style="margin-bottom: 1rem;">5% Cashback</h3>
+                <p class="text-muted">Earn cashback on every purchase! Free members get 5%, Premium members get 10%.</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">💬</div>
+                <h3 style="margin-bottom: 1rem;">24/7 Support</h3>
+                <p class="text-muted">Round-the-clock live support. Our team is always ready to help you with any questions.</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">⭐</div>
+                <h3 style="margin-bottom: 1rem;">Premium Benefits</h3>
+                <p class="text-muted">Upgrade to Premium for exclusive discounts, early access, and priority support.</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🎁</div>
+                <h3 style="margin-bottom: 1rem;">Referral Program</h3>
+                <p class="text-muted">Refer friends and earn 10% of their purchases as cashback. Share the gaming love!</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🏆</div>
+                <h3 style="margin-bottom: 1rem;">Indie Support</h3>
+                <p class="text-muted">Dedicated platform for indie developers. Discover unique games and support creators.</p>
+            </div>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value">10K+</div>
+                <div class="stat-label">Games Available</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">5%</div>
+                <div class="stat-label">Cashback on Every Purchase</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">24/7</div>
+                <div class="stat-label">Live Support</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">Premium</div>
+                <div class="stat-label">Exclusive Benefits</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+</body>
+</html>
